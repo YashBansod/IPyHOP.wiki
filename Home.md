@@ -56,6 +56,6 @@ Please see the code doc strings for detailed descriptions of IPyHOP's classes an
 
 ## Wiki Contents:  
 - ### [**Project Setup Instructions**](https://github.com/YashBansod/IPyHOP/wiki/Project-Setup-Instructions)
-- ### [**Run Instructions**]()
+- ### [**Run Instructions**](https://github.com/YashBansod/IPyHOP/wiki/Run-Instructions)
 - ### [**Project Content Description**]()
 - ### [**IPyHOP Detailed Description**]()
