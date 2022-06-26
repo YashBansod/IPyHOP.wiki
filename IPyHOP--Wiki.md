@@ -1,4 +1,4 @@
-# [IPyHOP](https://github.com/YashBansod/IPyHOP/)
+
 
 ---
   
@@ -58,7 +58,7 @@ Please see the code doc strings for detailed descriptions of IPyHOP's classes an
 
 
 ## Wiki Contents:  
-- [**Wiki Home**](https://github.com/YashBansod/IPyHOP/wiki)
+- [**IPyHOP Wiki**](https://github.com/YashBansod/IPyHOP/wiki)
 - [**Project Setup Instructions**]()
 - [**Run Instructions**]()
 - [**Overview**]()
